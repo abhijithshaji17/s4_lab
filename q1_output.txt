@@ -1,0 +1,38 @@
++------------------+-----------------------+
+| Student_Name     | Email                 |
++------------------+-----------------------+
+| Aarav Menon      | aarav.menon@gmail.com |
+| Diya Nair        | diya.nair@gmail.com   |
+| Rohan Varma      | rohan.varma@gmail.com |
+| Meera Krishnan   | meera.k@gmail.com     |
+| Siddharth Pillai | siddharth.p@gmail.com |
+| Ananya Das       | ananya.das@gmail.com  |
+| Karthik Raj      | karthik.raj@gmail.com |
+| Neha George      | neha.george@gmail.com |
++------------------+-----------------------+
++------------+--------------+---------------+--------+-----------------------+-------+
+| Student_ID | Student_Name | Date_of_Birth | Gender | Email                 | City  |
++------------+--------------+---------------+--------+-----------------------+-------+
+|        101 | Aarav Menon  | 2005-03-14    | Male   | aarav.menon@gmail.com | Kochi |
+|        103 | Rohan Varma  | 2005-07-09    | Male   | rohan.varma@gmail.com | Kochi |
+|        106 | Ananya Das   | 2005-05-04    | Female | ananya.das@gmail.com  | Kochi |
++------------+--------------+---------------+--------+-----------------------+-------+
++-----------+--------------------------------+---------+
+| Course_ID | Course_Name                    | Credits |
++-----------+--------------------------------+---------+
+| CS201     | Database Management Systems    |       4 |
+| CS202     | Data Structures and Algorithms |       4 |
+| CS204     | Artificial Intelligence        |       4 |
++-----------+--------------------------------+---------+
++------------+------------------+---------------+--------+-----------------------+--------------------+
+| Student_ID | Student_Name     | Date_of_Birth | Gender | Email                 | City               |
++------------+------------------+---------------+--------+-----------------------+--------------------+
+|        101 | Aarav Menon      | 2005-03-14    | Male   | aarav.menon@gmail.com | Kochi              |
+|        106 | Ananya Das       | 2005-05-04    | Female | ananya.das@gmail.com  | Kochi              |
+|        102 | Diya Nair        | 2004-11-22    | Female | diya.nair@gmail.com   | Thiruvananthapuram |
+|        107 | Karthik Raj      | 2004-12-11    | Male   | karthik.raj@gmail.com | Kottayam           |
+|        104 | Meera Krishnan   | 2005-01-30    | Female | meera.k@gmail.com     | Kozhikode          |
+|        108 | Neha George      | 2005-08-25    | Female | neha.george@gmail.com | Ernakulam          |
+|        103 | Rohan Varma      | 2005-07-09    | Male   | rohan.varma@gmail.com | Kochi              |
+|        105 | Siddharth Pillai | 2004-09-18    | Male   | siddharth.p@gmail.com | Thrissur           |
++------------+------------------+---------------+--------+-----------------------+--------------------+
